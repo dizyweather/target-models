@@ -1,0 +1,9 @@
+<mujoco model="small_armor_plate">
+  <!-- Panel dimensions from driving-sim. The face measures 135 × 125 mm.
+       The thickness is 5 mm. MuJoCo stores half-extents in meters
+       in the order thickness, width, height. -->
+  <worldbody>
+    <geom name="small_armor_plate" type="box" size="0.0025 0.0675 0.0625"
+          mass="0" contype="0" conaffinity="0"/>
+  </worldbody>
+</mujoco>

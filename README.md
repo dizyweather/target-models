@@ -2,7 +2,11 @@
 
 When two policies run on different trajectories, an easier path can look like a better policy. We built a MuJoCo simulation that lets us replay the same motion for each policy. A scenario, a random seed, and a duration specify the run.
 
-This final project includes the motion models, a desktop viewer, tests, and the reusable parts of our reinforcement learning experiments. [How we ran the experiments](docs/experiments.md) explains how the pieces fit together. The original task environment, robot integrations, and trained weights are omitted, so this repository does not reproduce the full training run.
+## Why we created a separate repository
+
+Our main repository connects directly to the auto-aim system we use in competition. We created this public version for our final project so we can share our simulation and learning methods without giving other teams access to our competition code, configuration, or development history.
+
+This version includes the motion models, a desktop viewer, tests, and the reusable parts of our reinforcement learning experiments. [How we ran the experiments](docs/experiments.md) explains how the pieces fit together. The original task environment, robot integrations, and trained weights are omitted, so this repository does not reproduce the full training run.
 
 ![Two simulated chassis with blue and amber panels rotating in opposite directions in the MuJoCo viewer](docs/viewer.png)
 
